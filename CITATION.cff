@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+type: software
+license: MIT
+message: "Please cite this release and the accompanying article if you use these files."
+title: "Valuing flexible hydrogen deliveries to refineries under inventory and supply constraints: model and data"
+version: "1.1.2"
+date-released: "2026-12-30"
+authors:
+  - family-names: Bokde
+    given-names: Neeraj Dhanraj
+    affiliation: Technology Innovation Institute
+  - family-names: Hart
+    given-names: Philip
+    affiliation: Technology Innovation Institute
+abstract: >-
+  Hourly simulations of electrolysis, hydrogen storage, supply orders and
+  flexible refinery deliveries. The model compares annual operating and
+  reserve costs under hourly and daily emergency supply limits. The release
+  includes German and Danish power inputs, contract and equipment scenarios,
+  reference results, figure code and numerical checks.
+keywords:
+  - hydrogen
+  - electrolysis
+  - industrial demand flexibility
+  - refinery
+  - storage
+  - electricity networks

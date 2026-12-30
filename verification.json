@@ -1,0 +1,175 @@
+{
+  "date": "2026-12-29",
+  "environment": {
+    "python": "3.12.16",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "logical_cpus": 9,
+    "packages": {
+      "numpy": "2.3.5",
+      "pandas": "2.2.3",
+      "scipy": "1.17.0",
+      "matplotlib": "3.10.8",
+      "PyMuPDF": "1.26.6"
+    }
+  },
+  "compiler": "g++ 14.2.0",
+  "tex": "Tectonic 0.17.0",
+  "historical_hydrogen": {
+    "result": "passed",
+    "tables": 53,
+    "seconds": 6042,
+    "workers_initial": 2,
+    "workers_later": 7
+  },
+  "release_check": {
+    "result": "passed",
+    "data_checksums": 103,
+    "figures_pixel_exact": 15,
+    "dpi": 144,
+    "seconds": 296
+  },
+  "reliability": {
+    "screen_policies": 2256,
+    "screen_histories": 5,
+    "shortlisted_policies": 150,
+    "selection_histories": 100,
+    "frozen_scenario_choices": 265,
+    "unique_finite_capacity_configurations": 141,
+    "validation_histories": 300,
+    "finite_capacity_records": 42300,
+    "execution": "staged; existing records reused only with unchanged simulation inputs and equations",
+    "observed_stage_timings": [
+      {
+        "stage": "diagnostics",
+        "seconds": 35.82402717600053,
+        "jobs": 4
+      },
+      {
+        "stage": "screen",
+        "seconds": 633.9665589199994,
+        "jobs": 5
+      },
+      {
+        "stage": "selection",
+        "seconds": 481.89998274500067,
+        "jobs": 5
+      },
+      {
+        "stage": "screen",
+        "seconds": 110.39981173900014,
+        "jobs": 5
+      },
+      {
+        "stage": "selection",
+        "seconds": 565.6098695220007,
+        "jobs": 5
+      },
+      {
+        "stage": "screen",
+        "seconds": 150.4273968790003,
+        "jobs": 1
+      },
+      {
+        "stage": "screen",
+        "seconds": 75.27066990400272,
+        "jobs": 1
+      },
+      {
+        "stage": "validation",
+        "seconds": 1444.8291746800023,
+        "jobs": 5
+      },
+      {
+        "stage": "selection",
+        "seconds": 30.016695654001524,
+        "jobs": 5
+      },
+      {
+        "stage": "validation",
+        "seconds": 406.29351592999956,
+        "jobs": 5
+      },
+      {
+        "stage": "summary",
+        "seconds": 45.686404914002196,
+        "jobs": 5
+      }
+    ]
+  },
+  "isolated_repeat": {
+    "seeds": [
+      3001,
+      3150,
+      3300
+    ],
+    "records": 423,
+    "matching": "all fields, atol=1e-6, rtol=1e-9",
+    "seconds": 80.24544370100193,
+    "peak_process_rss_kib": 310852
+  },
+  "electricity_optimization": "not rerun; supplied hourly MW inputs reused; source and optional solver entry points included",
+  "editorial_update": {
+    "result": "passed",
+    "check_seconds": 66,
+    "figures_pixel_exact": 15,
+    "pdf_pages": 39,
+    "em_dashes": 0,
+    "numerical_files_unchanged": true,
+    "equations_unchanged": true
+  },
+  "publication_revision": {
+    "date": "2026-12-29",
+    "result": "passed",
+    "public_check_seconds": 35,
+    "data_checksums": 103,
+    "figures_pixel_exact": 15,
+    "figure_dpi": 144,
+    "pdf_pages": 40,
+    "main_numbered_equations": 5,
+    "unresolved_references_or_citations": 0,
+    "em_dashes": 0,
+    "all_figure_text_black": true,
+    "visual_layout_review": "main text and appendices",
+    "numerical_input_and_result_files_unchanged": true,
+    "physical_implementation_unchanged": true,
+    "investment_search_rerun": false,
+    "electricity_optimizations_rerun": false
+  },
+  "ijhe_revision": {
+    "date": "2026-12-30",
+    "release": "1.1.1",
+    "result": "passed",
+    "public_check_seconds_including_initial_tex_download": 289,
+    "data_checksums": 103,
+    "figures_pixel_exact": 16,
+    "figure_dpi": 144,
+    "main_pdf_pages": 18,
+    "supplement_pdf_pages": 25,
+    "abstract_words": 145,
+    "highlights": 5,
+    "all_original_citation_keys_retained": 92,
+    "all_original_equation_labels_retained": 27,
+    "displayed_equation_environments_retained": 31,
+    "all_text_black": true,
+    "unresolved_references_or_citations": 0,
+    "em_dashes": 0,
+    "numerical_input_and_result_files_unchanged": true,
+    "physical_implementation_unchanged": true,
+    "investment_search_rerun": false,
+    "electricity_optimization_rerun": false
+  },
+  "integrated_appendices": {
+    "date": "2026-12-30",
+    "release": "1.1.2",
+    "result": "passed",
+    "public_check_seconds": 35,
+    "data_checksums": 103,
+    "figures_pixel_exact": 16,
+    "pdf_pages": 42,
+    "appendices": "A-G",
+    "unresolved_references_or_citations": 0,
+    "external_pdf_links": 0,
+    "scientific_content_unchanged": true,
+    "numerical_results_unchanged": true
+  }
+}
