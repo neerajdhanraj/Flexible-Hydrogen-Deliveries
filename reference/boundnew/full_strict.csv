@@ -1,0 +1,2 @@
+P,target,S,emergency_fixed,peak_fixed,peak_causal,breach_causal,gap_causal,emergency_causal,saving_causal,peak_preview,breach_preview,gap_preview,emergency_preview,saving_preview,nblocks,LP_peak,LP_min_cost,LP_dualerr,ceiling,forced,lo,hi
+4.0,0.75,75.0,54.3200740593925,4.0,3.9859375000000004,0,0.0,51.79550030501072,25464.701194955433,3.9278091579936234,0,0.0,48.70786659788949,67059.07632890028,7976.4,4.0,596972.8709477484,2.8952248006438217e-09,156008.16588374664,False,19206.516127699142,32926.35198590355
